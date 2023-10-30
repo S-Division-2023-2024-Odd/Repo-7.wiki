@@ -13,7 +13,8 @@
 |9|Indicate the type of medicine dispensed|
 
 
-# 2.2 Function tree
+# 2.2 Function tree)
+)![WhatsApp Image 2023-10-30 at 21 02 02_be98b34f](https://github.com/S-Division-2023-2024-Odd/Repo-7/assets/147725405/06bc1e40-2afa-4716-9139-d67def47b660)
 
 
 
