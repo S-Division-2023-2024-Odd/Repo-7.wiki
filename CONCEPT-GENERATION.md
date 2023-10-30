@@ -13,3 +13,6 @@
 |9|
 
 # 2.2 Function tree
+![WhatsApp Image 2023-10-30 at 21 02 02_be98b34f](https://github.com/S-Division-2023-2024-Odd/Repo-7/assets/147725405/2174a520-23a6-40d8-93aa-6c2825623057)
+
+# 2.3 Functions Clustering
