@@ -10,9 +10,25 @@
 |6|Provide air tight condition|
 |7|Store medicines|
 |8|Check medicine availability|
-|9|
+|9|Indicate the type of medicine dispensed|
+
 
 # 2.2 Function tree
-![WhatsApp Image 2023-10-30 at 21 02 02_be98b34f](https://github.com/S-Division-2023-2024-Odd/Repo-7/assets/147725405/2174a520-23a6-40d8-93aa-6c2825623057)
+
+
+
 
 # 2.3 Functions Clustering
+![WhatsApp Image 2023-10-30 at 21 02 02_be98b34f](https://github.com/S-Division-2023-2024-Odd/Repo-7/assets/147725405/06bc1e40-2afa-4716-9139-d67def47b660)
+
+#2.4 Sub Systems Identified
+
+|1|Dispense medication|
+|2|User interaction|
+|3|Indication|
+|4|Safety features|
+
+
+# 2.5 Establishing Means-
+# Morphological Chart
+
