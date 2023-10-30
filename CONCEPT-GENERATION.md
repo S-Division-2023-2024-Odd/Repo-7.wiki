@@ -21,7 +21,8 @@
 
 
 # 2.3 Functions Clustering
-![WhatsApp Image 2023-10-30 at 21 02 02_be98b34f](https://github.com/S-Division-2023-2024-Odd/Repo-7/assets/147725405/06bc1e40-2afa-4716-9139-d67def47b660)
+![WhatsApp Image 2023-10-30 at 21 12 35_2d69d241](https://github.com/S-Division-2023-2024-Odd/Repo-7/assets/147725405/d59edf8a-b8b0-44ce-9230-4ac47dabe0f4)
+
 
 ## 2.4 Sub Systems Identified
 |Sl no|sub systems|
